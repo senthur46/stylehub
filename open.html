@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Calculator</title>
+</head>
+<body>
+    Enter a Number:
+    <input type="number" id="num1"><br>
+    Enter a Number:
+    <input type="number" id="num2"><br>
+    <button onclick="add()">Add</button>
+    <button onclick="sub()">Sub</button>
+    <button onclick="mul()">Mul</button>
+    <button onclick="div()">Div</button><br>
+    <input type="number" id="Ans"><br>
+    <button type="reset">Reset</button>
+    
+    <script>
+        function add(){
+             const a = parseInt(document.getElementById("num1").value) ;
+        const b= parseInt(document.getElementById("num2").value);
+            const c=a+b; 
+            document.getElementById("Ans").value=c;
+        }
+        function sub(){
+             const a = parseInt(document.getElementById("num1").value) ;
+        const b= parseInt(document.getElementById("num2").value);
+            const c=a-b; 
+            document.getElementById("Ans").value=c;
+        }
+        function mul(){
+             const a = parseInt(document.getElementById("num1").value) ;
+        const b= parseInt(document.getElementById("num2").value);
+            const c=a*b; 
+            document.getElementById("Ans").value=c;
+        }
+        function div(){
+             const a = parseInt(document.getElementById("num1").value) ;
+        const b= parseInt(document.getElementById("num2").value);
+            const c=a/b; 
+            document.getElementById("Ans").value=c;
+        }
+
+    </script>
+</body>
+</html>
